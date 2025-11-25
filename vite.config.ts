@@ -5,7 +5,7 @@ import path from "path";
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [vue()],
-  base: "/",
+  base: process.env.VITE_BASE_PATH || "/",
   build: {
     outDir: "dist",
     assetsInlineLimit: 0, // Don't inline videos - keeps them as separate files
